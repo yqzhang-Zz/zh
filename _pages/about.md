@@ -255,6 +255,7 @@ TPAMI'22</span>
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
 </div>
 
+- *2026/11*: IEEE第26届数据挖掘国际会议（ICDM 2026）BlueSky论文一等奖
 - *2026/06*: IEEE汇刊TETCI杰出副主编
 - *2026/03*: 广东工业大学创新创业教育工作优秀导师
 - *2026/01*: 广东工业大学优秀研究生导师
