@@ -1,4 +1,7 @@
 entries:
+- id: news-2026-12-aaai-main
+  date: 2026-09
+  text: 🎉🎉 [一篇论文](/zh-publications/#paper-C063)被**AAAI 2027 Main Technical Track**录用，恭喜杨梓华和谢镇城同学！
 - id: news-2026-11-gdut-sti-key-project
   date: 2026-11
   text: 🎉🎉 OMG本科科研生获批主持**广东省大学生科创培育项目（重点项目）**，恭喜肖豪奕同学！
@@ -19,7 +22,7 @@ entries:
   text: 🎉🎉 论文“[Learning Self-Growth Maps for…](/zh-publications/#paper-J017)”（TNNLS 2025）入选**ESI热点论文**（2026/09），并连续5期入选**ESI高被引论文**（2026/01 &#124; .. &#124; 2026/09）。
 - id: news-102
   date: 2026-09
-  text: 🎉🎉 [一篇论文](/zh-publications/#paper-C059)被**ICDM 2026** Teen Research Track录用，恭喜朱正和谭泽熙同学！
+  text: 🎉 [一篇论文](/zh-publications/#paper-C059)被**ICDM 2026** Teen Research Track录用，恭喜朱正和谭泽熙同学！
 - id: news-003
   date: 2026-09
   text: 🎉 [两篇论文](/zh-publications/?highlight=C061,C060#paper-C061)被**BIBM 2026**录用为Regular Paper，恭喜蔡升宏同学和姬玉柱教授！
