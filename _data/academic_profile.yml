@@ -2,9 +2,9 @@ revision: profile-2026-10-04-r8-release1
 identity:
   name_zh: 张逸群
   name_en: Yiqun Zhang
-  institution_zh: 广东工业大学
-  unit_zh: 计算机学院
-  public_email: yqzhang@gdut.edu.cn
+  institution_zh: 华南理工大学
+  unit_zh: 未来技术学院
+  public_email: yqzhangzyq@gmail.com
   orcid: 0000-0002-0328-987X
   google_scholar_id: EnqM5F4AAAAJ
   dblp_id: 125/5587-6
@@ -30,10 +30,17 @@ education:
     institution: 深圳市红岭中学
     degree: null
 employment:
-  job-1:
-    start: 2026-01
+  job-0:
+    start: 2026-23
     end: null
     ongoing: true
+    institution: 华南理工大学
+    position: 先上岗教授
+    detailed: []
+  job-1:
+    start: 2026-01
+    end: 2026-11
+    ongoing: false
     institution: 广东工业大学
     position: 特聘教授
     detailed: []
@@ -89,9 +96,9 @@ metrics:
 author:
   name: 张逸群
   avatar: https://yqzhang-zz.github.io/zh/images/yqzhang.jpg
-  bio: IEEE高级会员<br>广东工业大学<br>计算机学院<br>特聘教授
+  bio: IEEE高级会员<br>华南理工大学<br>未来技术学院<br>先上岗教授
   location: 中国 · 广州
-  email: yqzhang@gdut.edu.cn
+  email: yqzhangzyq@gmail.com
   googlescholar: https://scholar.google.com/citations?user=EnqM5F4AAAAJ&hl=zh-CN
   dblp: https://dblp.org/pid/125/5587-6.html
   orcid: https://orcid.org/0000-0002-0328-987X
