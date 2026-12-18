@@ -50,7 +50,7 @@ ap_section: home
 -->
 
 <span class="anchor" id="news"></span>
-<h1 class="ap-heading" style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;"><span>🔥 新闻</span><a class="ap-all" href="/zh-news/" target="_self">全部新闻<svg viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></h1>
+<h1 class="ap-heading" style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;"><span>🔥 新闻</span><a class="ap-all" href="/zh-news/" target="_self">全部新闻<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></svg></a></h1>
 <div style="display: flex; align-items: flex-end; margin-top: 4px; margin-bottom: 20px;">
   <div style="width: 140px; height: 3px; background-color: #1A365D;"></div>
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
@@ -60,7 +60,7 @@ ap_section: home
   
 <span class='anchor' id="publications"></span>
 
-<h1 class="ap-heading" style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;"><span>📝 科研</span><a class="ap-all" href="/zh-publications/" target="_self">全部论文<svg viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></h1>
+<h1 class="ap-heading" style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;"><span>📝 科研</span><a class="ap-all" href="/zh-publications/" target="_self">全部论文<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></svg></a></h1>
 <div style="display: flex; align-items: flex-end; margin-top: 4px; margin-bottom: 20px;">
   <div style="width: 140px; height: 3px; background-color: #1A365D;"></div>
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
