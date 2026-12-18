@@ -17,7 +17,7 @@ ap_section: home
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-<nav class="ap-contents" aria-label="页内目录"><a href="#news" target="_self">新闻</a><a href="#publications" target="_self">论文</a><a href="#honors-and-awards" target="_self">荣誉获奖</a><a href="#educations" target="_self">教育背景</a><a href="#internships" target="_self">工作经历</a><a href="#invited-talks" target="_self">特邀报告</a><a href="#teaching" target="_self">教学</a></nav>
+<nav class="ap-contents" aria-label="页内目录"><a href="#news" target="_self">新闻</a><a href="#publications" target="_self">科研</a><a href="#honors-and-awards" target="_self">荣誉获奖</a><a href="#educations" target="_self">教育背景</a><a href="#internships" target="_self">工作经历</a><a href="#invited-talks" target="_self">特邀报告</a><a href="#teaching" target="_self">教学</a><a class="ap-students" href="/zh-OMG/" target="_self">学生培养<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></svg></a></nav>
 <span class='anchor' id='about-me'></span>
 
 <h1 style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;">👨‍🏫 关于我</h1>
@@ -50,7 +50,7 @@ ap_section: home
 -->
 
 <span class="anchor" id="news"></span>
-<h1 style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;">🔥 新闻</h1>
+<h1 class="ap-heading" style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;"><span>🔥 新闻</span><a class="ap-all" href="/zh-news/" target="_self">全部新闻<svg viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></h1>
 <div style="display: flex; align-items: flex-end; margin-top: 4px; margin-bottom: 20px;">
   <div style="width: 140px; height: 3px; background-color: #1A365D;"></div>
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
@@ -58,10 +58,9 @@ ap_section: home
 {% include academic-news-preview.html %}
 
   
-  ... ... 查看历史新闻请点<a href="/zh-news/" target="_self">这里</a> ... ...
 <span class='anchor' id="publications"></span>
 
-<h1 style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;">📝 论文</h1>
+<h1 class="ap-heading" style="border-bottom: none; margin-bottom: 8px; padding-bottom: 0;"><span>📝 科研</span><a class="ap-all" href="/zh-publications/" target="_self">全部论文<svg viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></h1>
 <div style="display: flex; align-items: flex-end; margin-top: 4px; margin-bottom: 20px;">
   <div style="width: 140px; height: 3px; background-color: #1A365D;"></div>
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
@@ -244,7 +243,6 @@ TPAMI'22</span>
 [{{ site.data.academic_publications_by_id.J005.title }}]({{ site.data.academic_publications_by_id.J005.link }})<br>
 {{ site.data.academic_publications_by_id.J005.authors_markdown }}
 
-  ... ... 完整论文列表请点<a href="/zh-publications/" target="_self">这里</a>或访问：[DBLP](https://dblp.org/pid/125/5587-6.html) &#124; [谷歌学术](https://scholar.google.com/citations?user=EnqM5F4AAAAJ&hl=zh-CN) ... ...
 
 
 <span class='anchor' id="honors-and-awards"></span>

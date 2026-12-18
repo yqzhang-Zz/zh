@@ -6,12 +6,3 @@ links:
 - key: home
   title: 个人主页
   url: /zh/
-- key: news
-  title: 新闻
-  url: /zh-news/
-- key: publications
-  title: 论文
-  url: /zh-publications/
-- key: students
-  title: 学生培养
-  url: /zh-OMG/

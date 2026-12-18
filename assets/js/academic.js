@@ -43,7 +43,43 @@
   }
   window.apFocusPapers=focusPapers;
   window.apFocusPaper=function(hash){focusPapers(hash,location.search);};
+  function watchContents(){
+    var nav=document.querySelector('.ap-contents');
+    if(!nav)return;
+    var links=Array.from(nav.querySelectorAll('a[href^="#"]')).map(function(a){
+      var el=document.getElementById(a.hash.slice(1));
+      return {a:a,el:el};
+    }).filter(function(pair){return !!pair.el;});
+    var prev=null,frame=0;
+    function mark(){
+      frame=0;
+      var edge=nav.getBoundingClientRect().bottom+24,current=null;
+      links.forEach(function(pair){
+        if(pair.el.getBoundingClientRect().top<=edge)current=pair.a;
+      });
+      if(links.length&&window.scrollY>0&&window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2)current=links[links.length-1].a;
+      if(prev===current)return;
+      if(prev)prev.removeAttribute('aria-current');
+      prev=current;
+      if(!current)return;
+      current.setAttribute('aria-current','location');
+      var n=nav.getBoundingClientRect(),p=current.getBoundingClientRect();
+      if(p.left<n.left||p.right>n.right)nav.scrollLeft+=p.left-n.left-12;
+    }
+    function update(){if(!frame)frame=requestAnimationFrame(mark);}
+    function size(){
+      document.documentElement.style.setProperty('--ap-toc-height',nav.offsetHeight+'px');
+      update();
+    }
+    if(window.ResizeObserver)new ResizeObserver(size).observe(nav);
+    window.addEventListener('scroll',update,{passive:true});
+    window.addEventListener('resize',size);
+    window.addEventListener('load',size);
+    size();
+  }
+
   function setup(){
+    watchContents();
     updateHeaderOffset();
     var mast=document.querySelector('.masthead');
     if(mast&&window.ResizeObserver)new ResizeObserver(updateHeaderOffset).observe(mast);

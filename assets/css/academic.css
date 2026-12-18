@@ -28,3 +28,17 @@
 @media(max-width:430px){.ap-main-links{gap:16px}.ap-navigation a{font-size:14px}.ap-language{font-size:13px!important}.ap-header-wrap{padding-left:12px;padding-right:12px}.ap-navigation{gap:12px}.ap-language .ap-slash{margin:0 1px}}
 @media(max-width:350px){.ap-main-links{gap:6px}.ap-navigation a{font-size:13px}.ap-header-wrap{padding-left:8px;padding-right:8px}.ap-navigation{gap:6px}.ap-language{font-size:12px!important}}
 @media(prefers-reduced-motion:reduce){.ap-paper.ap-target,.ap-main-links a::after{transition:none}}
+
+/* In-page links share one sticky bar; anchor targets clear both bars. */
+.ap-contents{align-items:center;scroll-padding-inline:8px}
+.ap-contents a[aria-current="location"]{color:#0b5394;font-weight:600}
+.ap-contents .ap-students{margin-left:auto;padding-left:17px;border-left:1px solid #c4cfdc;display:inline-flex;align-items:center;gap:5px;color:#16486e}
+.ap-students svg,.ap-all svg{width:1em;height:1em;flex-shrink:0}
+.ap-heading{display:flex;align-items:baseline;justify-content:space-between;gap:1em}
+.ap-heading .ap-all{display:inline-flex;align-items:center;gap:.35em;white-space:nowrap;font-size:.53em;font-weight:500;color:#285880;text-decoration:none;letter-spacing:0}
+.ap-heading .ap-all:hover,.ap-heading .ap-all:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.ap-paper,[id^="year-"],[id^="news-"],[id^="papers-"]{scroll-margin-top:calc(var(--ap-masthead-height,56px) + var(--ap-toc-height,46px) + 16px)}
+.ap-year{font-variant-numeric:tabular-nums;margin:1.6em 0 .7em;color:#1a365d;font-size:1.16em}
+.ap-paper{overflow-wrap:anywhere}
+@media(max-width:430px){.ap-heading .ap-all{font-size:14px}}
+
