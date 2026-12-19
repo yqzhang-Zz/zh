@@ -7,7 +7,7 @@
   position: relative;
   margin-bottom: 0;
   scroll-margin-top: calc(var(--ap-masthead-height, 56px) + var(--ap-toc-height, 46px) + 16px);
-  padding: 0 0 12px;
+  padding: 0 0 9px;
   border-bottom: 1px solid #1a365d;
   text-align: left;
 }
@@ -26,7 +26,7 @@ html[lang="en"] .research-heading::after { width: min(200px, 40%); }
   display: inline-flex;
   align-items: center;
   gap: .35em;
-  font-size: max(14px, .53em);
+  font-size: var(--ap-link-size, 14px);
   font-weight: 500;
   line-height: 1.4;
   white-space: nowrap;
@@ -48,29 +48,58 @@ html[lang="en"] .research-heading::after { width: min(200px, 40%); }
   break-inside: avoid;
 }
 .research-area + .research-area { border-top: 1px solid #cbd9e4; }
+/* The original blue badge sits on the top left of the image.
+   Leave a white strip for it so diagrams are never covered. */
 .research-figures {
-  display: flex;
-  width: 100%;
+  display: grid;
+  container: figure-box / inline-size;
+  grid-template-columns: repeat(2, minmax(0,1fr));
   align-items: center;
-  gap: 2.5%;
+  width: 100%;
+  max-width: 400px;
+  min-width: 0;
+  gap: .5em 2.5%;
+  background: #fff;
+  box-shadow: 3px 3px 6px #888;
+  font: 15px/1.5 "Trebuchet MS", Helvetica, sans-serif;
 }
-.research-figures a { flex: 1 1 0; min-width: 0; display: block; cursor: zoom-in; }
+.research-figures h2.badge {
+  position: relative;
+  grid-column: 1 / -1;
+  box-sizing: border-box;
+  margin: .5em 0 0 -.5em;
+  padding: 0 1rem;
+  width: max-content;
+  max-width: 100%;
+  background: #00369f;
+  color: #fff;
+  font: 700 1em/1.5 "Trebuchet MS", Helvetica, sans-serif;
+  text-align: left;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+:lang(en) .research-figures h2.badge {
+  padding-inline: .7em;
+  font-size: clamp(14px, 4.13cqi, 15px);
+  letter-spacing: -.1px;
+}
+@container figure-box (max-width: 341px) {
+  :lang(en) .research-area:first-child h2.badge { max-width: min(15em, 100%); }
+}
+.research-figures a:only-of-type { grid-column: 1 / -1; }
+.research-figures a { min-width: 0; display: block; cursor: zoom-in; }
 .research-figures img { display: block; width: 100%; height: auto; margin: 0; border: 0; }
 .research-info { min-width: 0; container: topics / inline-size; }
-.research-info h2, .research-info h3 { font-family: inherit; text-align: left; text-wrap: balance; }
-.research-info h2 {
-  margin: 0 0 14px;
-  color: #19395f;
-  font-size: 21px;
-  line-height: 1.35;
-  font-weight: 700;
-}
 .research-info h3 {
   margin: 0 0 6px;
   color: #30495f;
-  font-size: 16.5px;
+  font-family: inherit;
+  font-size: 15px;
   line-height: 1.4;
-  font-weight: 500;
+  font-weight: 600;
+  text-align: left;
+  text-wrap: balance;
 }
 .research-topic + .research-topic { margin-top: 13px; }
 .research-papers { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
@@ -99,8 +128,6 @@ html[lang="en"] .research-heading::after { width: min(200px, 40%); }
 /* Use the actual text column, including when the sidebar appears. */
 @container topics (max-width: 500px) {
   .research-six { display: grid; grid-template-columns: repeat(3, max-content); justify-content: start; }
-  .research-info h2 { font-size: 20px; margin-bottom: 12px; }
-  .research-info h3 { font-size: 16px; }
 }
 @container topics (max-width: 338px) {
   .research-papers { gap: 5px; }
@@ -119,14 +146,8 @@ html[lang="en"] .research-heading::after { width: min(200px, 40%); }
 @media (max-width: 675px) {
   .research-area { grid-template-columns: minmax(0, 1fr); row-gap: 18px; padding: 25px 0; }
   .research-figures { width: min(100%, 440px); justify-self: center; }
-  .research-info h3 { font-size: 15.5px; }
   .page__content .research-papers a { min-height: 32px; padding-block: 6px; }
 }
-@media (max-width: 430px) {
-  html[lang="en"] .research-heading .research-links { font-size: 13px; }
-  .research-heading .research-links { font-size: 14px; }
-}
 @media (max-width: 350px) {
-  html[lang="en"] .research-heading .research-links { font-size: 12px; }
   .page__content h1.research-heading { flex-wrap: wrap; }
 }
