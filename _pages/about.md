@@ -292,6 +292,7 @@ TPAMI'22</span>
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
 </div>
 
+- *{{ site.data.academic_profile.employment["job-0"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-0"].end | replace: "-", "/" }}*: 华南理工大学，未来技术学院，先上岗教授
 - *{{ site.data.academic_profile.employment["job-1"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-1"].end | replace: "-", "/" }}*: 广东工业大学，计算机学院，特聘教授
 - *{{ site.data.academic_profile.employment["job-2"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-2"].end | replace: "-", "/" }}*: 香港浸会大学，计算机科学系，访问研究学者
 - *{{ site.data.academic_profile.employment["job-3"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-3"].end | replace: "-", "/" }}*: 广东工业大学，计算机学院，副教授
