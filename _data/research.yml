@@ -1,0 +1,145 @@
+# Home page research selection. Keep the same file in both homepage repositories.
+# Each id is the existing paper ID in /zh-publications/#paper-ID. Order = display order.
+- zh: 异质数据无监督学习
+  en: Unsupervised Learning on Heterogeneous Data
+  figures:
+  - file: qgrl.png
+    width: 1321
+    height: 652
+    zh: QGRL：异质属性的层次耦合编码
+    en: 'QGRL: hierarchical coupling encoding for heterogeneous attributes'
+  topics:
+  - zh: 异质属性度量学习与聚类
+    en: Metric Learning and Clustering for Mixed Attributes
+    papers:
+    - id: C063
+      label: AAAI’27
+      title: 'SEAM: Semantic Enrichment through Cluster-Aware Metric Learning for Mixed-Data Clustering'
+    - id: C048
+      label: SIGMOD’26
+      title: Categorical Data Clustering via Value Order Estimated Distance Metric Learning
+    - id: C043
+      label: AAAI’26
+      title: 'Break the Tie: Learning Cluster-Customized Category Relationships for Categorical Data Clustering'
+    - id: J005
+      label: TPAMI’22
+      title: Learnable Weighting of Intra-attribute Distances for Categorical Data Clustering with Nominal and Ordinal Attributes
+    - id: C006
+      label: IJCAI’22
+      title: 'Het2Hom: Representation of Heterogeneous Attributes into Homogeneous Concept Spaces for Categorical-and-Numerical-Attribute Data Clustering'
+    - id: C005
+      label: AAAI’20
+      title: An Ordinal Data Clustering Algorithm with Automated Distance Learning
+  - zh: 图表征学习与聚类
+    en: Graph Representation Learning and Clustering
+    papers:
+    - id: C062
+      label: SIGMOD’27
+      title: Exact Graph Structure Learning with Tensor Affinity for Topology-Refined Deep Clustering
+    - id: C018
+      label: SIGKDD’24
+      title: 'QGRL: Quaternion Graph Representation Learning for Heterogeneous Feature Data Clustering'
+    - id: J006
+      label: TNNLS’23
+      title: Graph-based Dissimilarity Measurement for Cluster Analysis of Any-Type-Attributed Data
+- zh: 非稳态数据分析
+  en: Nonstationary Data Analysis
+  figures:
+  - file: bluesky.png
+    width: 1102
+    height: 780
+    zh: BlueSky：预测与行动对后续观测的反馈
+    en: 'BlueSky: how predictions and actions affect future observations'
+  - file: anchormoe.png
+    width: 1235
+    height: 860
+    zh: AnchorMoE：时间序列中各时段的贡献度与可靠性
+    en: 'AnchorMoE: contribution and reliability across time steps'
+  topics:
+  - zh: 时间序列表征与建模
+    en: Time Series Representation and Modeling
+    papers:
+    - id: C054
+      label: SIGKDD’26
+      title: 'AnchorMoE: Interpretable Time Series Classification via Anchor-Routed MoE'
+    - id: C044
+      label: AAAI’26
+      title: 'Mask the Redundancy: Evolving Masking Representation Learning for Multivariate Time-Series Clustering'
+    - id: C058
+      label: ICDM’26 · BlueSky
+      title: 'When Prediction Shapes the Future: A BlueSky Agenda for Reflexive Time Series Analysis'
+  - zh: 概念漂移检测与持续学习
+    en: Concept Drift Detection and Continual Learning
+    papers:
+    - id: J017
+      label: TNNLS’25
+      title: Learning Self-Growth Maps for Fast and Accurate Imbalanced Streaming Data Clustering
+    - id: J022
+      label: TCYB’26
+      title: Online Heterogeneous Feature Selection
+- zh: LLMs & AI4Science
+  en: LLMs & AI4Science
+  figures:
+  - file: seam.png
+    width: 1321
+    height: 434
+    zh: SEAM：大语言模型增强的混合数据聚类
+    en: 'SEAM: semantic enrichment for mixed-data clustering with LLMs'
+  topics:
+  - zh: 大语言模型适配与表征增强
+    en: LLM Adaptation and Semantic Enrichment
+    papers:
+    - id: C064
+      label: ICLR’27
+      title: 'PHISA: Polarized Hypergraphs Induce Spectral Adaptation of Biomedical LLMs for Survival Prediction'
+    - id: C063
+      label: AAAI’27
+      title: 'SEAM: Semantic Enrichment through Cluster-Aware Metric Learning for Mixed-Data Clustering'
+  - zh: 大语言模型应用综述与展望
+    en: 'LLM Applications: Surveys and Perspectives'
+    papers:
+    - id: J023
+      label: TAI’26a
+      title: 'Trending Applications of Large Language Models: A User Perspective Survey'
+    - id: J026
+      label: TAI’26b
+      title: 'How to Ask the AI: A User Perspective Survey for Large Language Model Prompting'
+    - id: J018
+      label: PEASA’25
+      title: 'AI in the Era of Large Language Models: Current State, Applications, Limitations, and Future'
+- zh: 异构联邦学习
+  en: Heterogeneous Federated Learning
+  figures:
+  - file: fed-hire.png
+    width: 1340
+    height: 478
+    zh: Fed-HIRE：联邦层次聚类
+    en: 'Fed-HIRE: federated hierarchical clustering'
+  topics:
+  - zh: 无监督联邦学习
+    en: Unsupervised Federated Learning
+    papers:
+    - id: C057
+      label: CIKM’26
+      title: 'Stitch the Fragments: One-Shot Hierarchical Federated Clustering'
+    - id: J020
+      label: INS’26
+      title: Federated Hierarchical Clustering with Automatic Selection of Optimal Cluster Numbers
+    - id: J024
+      label: IoTJ’26
+      title: One-Shot Federated Clustering of Non-Independent Completely Distributed Data
+    - id: C027
+      label: AAAI’25
+      title: Asynchronous Federated Clustering with Unknown Number of Clusters
+  - zh: 异构与个性化联邦学习
+    en: Heterogeneous and Personalized Federated Learning
+    papers:
+    - id: C049
+      label: CVPR’26
+      title: Fine-Tuning Impairs the Balancedness of Foundation Models in Long-tailed Personalized Federated Learning
+    - id: C031
+      label: CVPR’25
+      title: 'Mind the Gap: Confidence Discrepancy Can Guide Federated Semi-Supervised Learning Across Pseudo-Mismatch'
+    - id: J009
+      label: TNNLS’25
+      title: Allosteric Feature Collaboration for Model-Heterogeneous Federated Learning

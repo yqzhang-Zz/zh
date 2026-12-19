@@ -1,0 +1,38 @@
+{% assign lang = page.ap_lang | default: "zh" %}
+{% assign gallery = site.baseurl | append: '/assets/research/' %}
+<link rel="stylesheet" href="{{ gallery }}research.css">
+<h1 id="publications" class="research-heading">
+  {% if lang == "en" %}
+    <span>📝 Research</span>
+    <span class="research-links"><a href="https://scholar.google.com/citations?user=EnqM5F4AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a><span aria-hidden="true">·</span><a href="https://dblp.org/pid/125/5587-6.html" target="_blank" rel="noopener noreferrer">DBLP</a></span>
+  {% else %}
+    <span>📝 科研</span>
+    <a class="research-links" href="/zh-publications/" target="_self">全部论文<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></svg></a>
+  {% endif %}
+</h1>
+<div class="research-areas">
+{% for area in site.data.research %}
+  <div class="research-area">
+    <div class="research-figures">
+    {% for figure in area.figures %}
+      <a href="{{ gallery }}{{ figure.file }}" title="{{ figure[lang] | escape }}" target="_blank" rel="noopener">
+        <img src="{{ gallery }}{{ figure.file }}" alt="{{ figure[lang] | escape }}" width="{{ figure.width }}" height="{{ figure.height }}" loading="lazy" decoding="async">
+      </a>
+    {% endfor %}
+    </div>
+    <div class="research-info">
+      <h2>{{ area[lang] | escape }}</h2>
+      {% for topic in area.topics %}
+      <div class="research-topic">
+        <h3>{{ topic[lang] | escape }}</h3>
+        <div class="research-papers{% if topic.papers.size == 6 %} research-six{% endif %}">
+        {% for paper in topic.papers %}
+          <a href="/zh-publications/#paper-{{ paper.id }}" target="_self" title="{{ paper.title | escape }}" aria-label="{{ paper.label | escape }}: {{ paper.title | escape }}">{{ paper.label | escape }}</a>
+        {% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+{% endfor %}
+</div>

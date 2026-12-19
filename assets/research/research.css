@@ -1,0 +1,132 @@
+/* Isolate the homepage research section from the site's news and paper links. */
+.page__content h1.research-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  position: relative;
+  margin-bottom: 0;
+  scroll-margin-top: calc(var(--ap-masthead-height, 56px) + var(--ap-toc-height, 46px) + 16px);
+  padding: 0 0 12px;
+  border-bottom: 1px solid #1a365d;
+  text-align: left;
+}
+.page__content h1.research-heading::before { content: none; }
+.research-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: min(140px, 40%);
+  height: 3px;
+  background: #1a365d;
+}
+html[lang="en"] .research-heading::after { width: min(200px, 40%); }
+.research-heading .research-links {
+  display: inline-flex;
+  align-items: center;
+  gap: .35em;
+  font-size: max(14px, .53em);
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.page__content .research-heading a { color: #285880; text-decoration: none; }
+.page__content .research-heading a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 3px; }
+.research-areas {
+  container: research / inline-size;
+  font-family: Arial, "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  text-align: left;
+  margin-bottom: 1em;
+}
+.research-area {
+  display: grid;
+  grid-template-columns: 38.6% minmax(0,1fr);
+  align-items: center;
+  column-gap: clamp(20px, 3.3%, 36px);
+  padding: clamp(26px, 3.5%, 38px) 0;
+  break-inside: avoid;
+}
+.research-area + .research-area { border-top: 1px solid #cbd9e4; }
+.research-figures {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 2.5%;
+}
+.research-figures a { flex: 1 1 0; min-width: 0; display: block; cursor: zoom-in; }
+.research-figures img { display: block; width: 100%; height: auto; margin: 0; border: 0; }
+.research-info { min-width: 0; container: topics / inline-size; }
+.research-info h2, .research-info h3 { font-family: inherit; text-align: left; text-wrap: balance; }
+.research-info h2 {
+  margin: 0 0 14px;
+  color: #19395f;
+  font-size: 21px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+.research-info h3 {
+  margin: 0 0 6px;
+  color: #30495f;
+  font-size: 16.5px;
+  line-height: 1.4;
+  font-weight: 500;
+}
+.research-topic + .research-topic { margin-top: 13px; }
+.research-papers { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.page__content .research-papers a {
+  display: inline-block;
+  box-sizing: border-box;
+  padding: 4px 8px;
+  background: #e3f2fd;
+  color: #0b5394;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -.1px;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.page__content .research-papers a:is(:hover,:focus-visible) {
+  color: #143d66;
+  background: #cbe8ff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.research-area a:focus-visible, .research-heading a:focus-visible { outline: 2px solid #3079ac; outline-offset: 2px; }
+/* Use the actual text column, including when the sidebar appears. */
+@container topics (max-width: 500px) {
+  .research-six { display: grid; grid-template-columns: repeat(3, max-content); justify-content: start; }
+  .research-info h2 { font-size: 20px; margin-bottom: 12px; }
+  .research-info h3 { font-size: 16px; }
+}
+@container topics (max-width: 338px) {
+  .research-papers { gap: 5px; }
+  .page__content .research-papers a { font-size: 13px; padding: 5px 6px; }
+}
+@container topics (max-width: 256px) {
+  .research-six { grid-template-columns: repeat(2, max-content); }
+}
+@container topics (max-width: 178px) {
+  .research-six { display: flex; }
+}
+@container research (max-width: 645px) {
+  .research-area { grid-template-columns: minmax(0, 1fr); row-gap: 18px; padding: 25px 0; }
+  .research-figures { width: min(100%, 440px); justify-self: center; }
+}
+@media (max-width: 675px) {
+  .research-area { grid-template-columns: minmax(0, 1fr); row-gap: 18px; padding: 25px 0; }
+  .research-figures { width: min(100%, 440px); justify-self: center; }
+  .research-info h3 { font-size: 15.5px; }
+  .page__content .research-papers a { min-height: 32px; padding-block: 6px; }
+}
+@media (max-width: 430px) {
+  html[lang="en"] .research-heading .research-links { font-size: 13px; }
+  .research-heading .research-links { font-size: 14px; }
+}
+@media (max-width: 350px) {
+  html[lang="en"] .research-heading .research-links { font-size: 12px; }
+  .page__content h1.research-heading { flex-wrap: wrap; }
+}
