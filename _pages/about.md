@@ -292,10 +292,9 @@ TPAMI'22</span>
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
 </div>
 
-- *{{ site.data.academic_profile.employment["job-1"].start | replace: "-", "/" }} 至今*: 广东工业大学，计算机学院，特聘教授
+- *{{ site.data.academic_profile.employment["job-1"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-1"].end | replace: "-", "/" }}*: 广东工业大学，计算机学院，特聘教授
 - *{{ site.data.academic_profile.employment["job-2"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-2"].end | replace: "-", "/" }}*: 香港浸会大学，计算机科学系，访问研究学者
-- *{{ site.data.academic_profile.employment["job-3"].detailed[1].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-3"].detailed[1].end | replace: "-", "/" }}*: 广东工业大学，计算机学院，副教授
-- *{{ site.data.academic_profile.employment["job-3"].detailed[0].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-3"].detailed[0].end | replace: "-", "/" }}*: 广东工业大学，计算机学院，特聘副教授
+- *{{ site.data.academic_profile.employment["job-3"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-3"].end | replace: "-", "/" }}*: 广东工业大学，计算机学院，副教授
 - *{{ site.data.academic_profile.employment["job-4"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-4"].end | replace: "-", "/" }}*: 广东工业大学，计算机学院，讲师
 - *{{ site.data.academic_profile.employment["job-5"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-5"].end | replace: "-", "/" }}*: 香港浸会大学，计算机科学系，博士后
 - *{{ site.data.academic_profile.employment["job-6"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-6"].end | replace: "-", "/" }}*: 香港浸会大学，计算机科学系，高级研究助理
