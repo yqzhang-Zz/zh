@@ -26,7 +26,7 @@ ap_section: home
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
 </div>
 
-本人为<a href="https://www2.scut.edu.cn/bioinformatics/main.htm" target="_blank"><strong>蔡宏民教授团队</strong></a>成员，主要从事**机器学习**与**数据科学**研究，包括：**[异质数据机器学习]** **[弱/无监督联邦学习]** **[非稳态数据分析]** 以及 **[大语言模型应用]**。已在相关领域的期刊和会议如**TPAMI, TNNLS, TCYB, SIGMOD, SIGKDD, ICLR, ICML, NeurIPS, CVPR**等发表论文{{ site.data.academic_profile.metrics.publications_total.zh_phrase }}，含**2篇ESI高被引论文**，**1篇ESI热点论文**。
+本人为<a href="https://www2.scut.edu.cn/bioinformatics/main.htm" target="_blank"><strong>蔡宏民教授团队</strong></a>成员，主要从事**机器学习**与**数据科学**研究，具体课题包括：**[异质数据机器学习]** **[弱/无监督联邦学习]** **[非稳态数据分析]** 以及 **[大语言模型应用]**。已在相关领域的期刊和会议如**TPAMI, TNNLS, TCYB, SIGMOD, SIGKDD, ICLR, ICML, NeurIPS, CVPR**等发表论文{{ site.data.academic_profile.metrics.publications_total.zh_phrase }}，含**2篇ESI高被引论文**，**1篇ESI热点论文**。
 
 <!--
 <a href='https://scholar.google.com/citations?user=EnqM5F4AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
