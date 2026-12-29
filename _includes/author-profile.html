@@ -4,9 +4,20 @@
 
 <div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
+  {% if page.author and site.data.authors[page.author] %}
   <div class="author__avatar">
     <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
   </div>
+  {% else %}
+  <link rel="stylesheet" href="/zh/assets/portrait/avatar.css">
+  <div class="author__avatar ap-portrait-slot">
+    <picture class="ap-portrait" data-frame="A">
+      <source type="image/webp" srcset="/zh/assets/portrait/1.webp">
+      <script src="/zh/assets/portrait/avatar.js"></script>
+      <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name | replace: '<br>', ' ' | strip_html | escape }}" fetchpriority="high">
+    </picture>
+  </div>
+  {% endif %}
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
