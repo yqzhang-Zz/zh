@@ -26,14 +26,22 @@ ap_section: home
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
 </div>
 
-本人现为华南理工大学未来技术学院先上岗教授，是<a href="https://www2.scut.edu.cn/bioinformatics/main.htm" target="_blank"><strong>蔡宏民教授团队</strong></a>成员，主要从事**机器学习**与**数据科学**研究，具体课题包括：**[异质数据机器学习]** **[弱/无监督联邦学习]** **[非稳态数据分析]** 以及 **[大语言模型应用]**。已在相关领域的期刊和会议如**TPAMI, TNNLS, TCYB, SIGMOD, SIGKDD, ICLR, ICML, NeurIPS, CVPR**等发表论文{{ site.data.academic_profile.metrics.publications_total.zh_phrase }}，含**2篇ESI高被引论文**，**1篇ESI热点论文**。
+{% assign profile = site.data.academic_profile %}
+{% assign current = profile.employment["job-0"] %}
+
+{{ profile.identity.name_zh }}，{{ profile.identity.institution_zh }}{{ profile.identity.unit_zh }}**{{ current.position }}、{{ current.supervisor }}**，[生物医学信息学实验室](https://www2.scut.edu.cn/bioinformatics/main.htm)成员（团队负责人：[蔡宏民教授](https://www2.scut.edu.cn/ft/2023/1201/c45109a527919/page.htm)）。于2013年获华南理工大学工学学士学位，2014年和2019年分别获香港浸会大学理学硕士和哲学博士学位（导师：[张晓明教授](https://www.comp.hkbu.edu.hk/~ymc/)）。
+
+主要从事**机器学习**与**数据科学**研究，与厦门大学[卢杨](https://jasonyanglu.github.io/)、深圳大学[李梦柯](https://keke921.github.io/)等保持密切的学术合作。具体研究方向包括：**[异质数据机器学习]** **[弱/无监督联邦学习]** **[非稳态数据分析]** 以及 **[大语言模型应用]**。
+
+已在**TPAMI、TNNLS、TCYB、SIGMOD、SIGKDD、ICLR、ICML、NeurIPS、CVPR**等期刊和会议发表论文{{ profile.metrics.publications_total.zh_phrase }}，含**2篇ESI高被引论文、1篇ESI热点论文**。主持**国家自然科学基金项目2项**（2024、2021）和省部级科研项目5项，入选**2025年度广东省青年珠江学者**和深圳市高层次人才奖励计划C类（2016—2021）。
+
+现任国际期刊 *IEEE Transactions on Emerging Topics in Computational Intelligence*（TETCI）**副主编**（Associate Editor）。在科学研究、专业服务及人才培养方面获得多项荣誉，包括广东省科技进步二等奖、最佳论文奖、IEEE TETCI杰出副主编奖、教育部-华为“智能基座”先锋教师称号等。
 
 <!--
 <a href='https://scholar.google.com/citations?user=EnqM5F4AAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.
 <a href='https://scholar.google.com/citations?user=EnqM5F4AAAAJ' target='_blank'><img src="https://img.shields.io/badge/citations-805-9cf?logo=Google%20Scholar&labelColor=f6f6f6&style=flat"></a>
 -->
 
-主持**国家自然科学基金2项**（2024、2021）和省部级科研项目5项，入选**广东省青年珠江学者**（2025）和**深圳市高层次人才奖励计划C类**（2016-2021）。现担任SCI期刊*IEEE Transactions on Emerging Topics in Computational Intelligence*（TETCI）**副主编**（Associate Editor）。在科学研究、专业服务、以及人才培养方面获得多项荣誉，含广东**省科技进步二等奖**（2023），**最佳论文奖**（Springer ISMIS’18，IEEE CIS Competition'20, IEEE DOCS'24），**IEEE TETCI杰出副主编奖**，教育部-华为“智能基座”先锋教师称号等。
 
 <!--
 <span style="color: #0b5394;">
@@ -107,7 +115,7 @@ ap_section: home
   <div style="flex-grow: 1; height: 1px; background-color: #1A365D;"></div>
 </div>
 
-- *{{ site.data.academic_profile.employment["job-0"].start | replace: "-", "/" }} 至今*: 华南理工大学，未来技术学院，先上岗教授
+- *{{ site.data.academic_profile.employment["job-0"].start | replace: "-", "/" }} 至今*: 华南理工大学，未来技术学院，{{ current.position }}
 - *{{ site.data.academic_profile.employment["job-1"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-1"].end | replace: "-", "/" }}*: 广东工业大学，计算机学院，特聘教授
 - *{{ site.data.academic_profile.employment["job-2"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-2"].end | replace: "-", "/" }}*: 香港浸会大学，计算机科学系，访问研究学者
 - *{{ site.data.academic_profile.employment["job-3"].start | replace: "-", "/" }} - {{ site.data.academic_profile.employment["job-3"].end | replace: "-", "/" }}*: 广东工业大学，计算机学院，副教授

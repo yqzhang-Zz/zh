@@ -268,3 +268,73 @@
     display: none;
   }
 }
+
+/* Campus and contact links. The full addresses share the sidebar gutter. */
+.author__urls .profile-contact {
+  display: flex;
+  align-items: baseline;
+  gap: .3em;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  width: 130%;
+  transition: none;
+  padding-right: 0;
+  font-size: 1em;
+
+  i { flex: none; }
+  @include breakpoint($large 1279px) { font-size: .88em; }
+}
+
+@media (min-width: 57.8125em) {
+  .profile_box .author__urls { display: block !important; }
+}
+
+@media not all and (min-width: 57.8125em) {
+  .profile_box .author__urls-wrapper { display: none; }
+  .profile_box .author__urls_sm {
+    display: grid;
+    margin-left: auto;
+    grid-template-columns: repeat(3, 1.58em);
+    flex-shrink: 0;
+    gap: .12em;
+    padding: 0;
+    font-size: 1.5em;
+
+    > a, summary {
+      display: grid;
+      place-items: center;
+      min-height: 1.7em;
+      cursor: pointer;
+    }
+  }
+  .profile_box .author__urls_sm summary::-webkit-details-marker { display: none; }
+  .profile_box .author__urls_sm summary::marker { content: ""; }
+  .sidebar:has(.profile-mail[open]) { z-index: 17; position: relative; }
+}
+
+@media (max-width: 380px) {
+  .profile_box .author__urls_sm { grid-template-columns: repeat(2, 1.58em); }
+}
+
+.profile-mail {
+  position: relative;
+  summary { color: inherit; }
+  &[open] summary { color: #1a365d; }
+  div {
+    position: absolute;
+    right: -1.7em;
+    top: 100%;
+    z-index: 2;
+    padding: .25rem .8rem;
+    white-space: nowrap;
+    font: 1rem/1.5 $sans-serif;
+    background: #fff;
+    border: 1px solid #d7dfe8;
+    border-radius: .45rem;
+    box-shadow: 0 4px 16px rgba(26,54,93,.14);
+  }
+  a { display: block; padding: .65rem 0; }
+  a + a { border-top: 1px solid #e3e8ef; }
+}
+
+@media (max-width: 380px) { .profile-mail div { right: 0; } }

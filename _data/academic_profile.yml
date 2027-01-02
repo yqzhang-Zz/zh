@@ -4,6 +4,7 @@ identity:
   name_en: Yiqun Zhang
   institution_zh: 华南理工大学
   unit_zh: 未来技术学院
+  scut_email: zhangyiqun@scut.edu.cn
   public_email: yqzhangzyq@gmail.com
   orcid: 0000-0002-0328-987X
   google_scholar_id: EnqM5F4AAAAJ
@@ -36,6 +37,7 @@ employment:
     ongoing: true
     institution: 华南理工大学
     position: 先上岗教授
+    supervisor: 博士生导师
     detailed: []
   job-1:
     start: 2026-01
@@ -96,9 +98,9 @@ metrics:
 author:
   name: 张逸群
   avatar: https://yqzhang-zz.github.io/zh/images/yqzhang.jpg
-  bio: IEEE高级会员<br>华南理工大学<br>未来技术学院<br>先上岗教授<br>博士生导师
-  location: 中国 · 广州
-  email: yqzhangzyq@gmail.com
+  membership: IEEE高级会员
+  location: 中国 · 广州 · 华工国际校区
+  map_url: "https://map.baidu.com/search/%E5%8D%8E%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%A6%E5%B9%BF%E5%B7%9E%E5%9B%BD%E9%99%85%E6%A0%A1%E5%8C%BA"
   googlescholar: https://scholar.google.com/citations?user=EnqM5F4AAAAJ&hl=zh-CN
   dblp: https://dblp.org/pid/125/5587-6.html
   orcid: https://orcid.org/0000-0002-0328-987X
